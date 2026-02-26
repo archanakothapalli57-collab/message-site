@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Special Message</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(45deg, #ff416c, #ff4b2b, #1e90ff, #8a2be2);
+            background-size: 400% 400%;
+            animation: gradientBG 8s ease infinite;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            font-size: 60px;
+            color: white;
+            text-shadow: 0 0 20px rgba(0,0,0,0.5);
+            animation: pop 1.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes pop {
+            from { transform: scale(1); }
+            to { transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+    <h1>Fuck You 😎</h1>
+</body>
+</html>
